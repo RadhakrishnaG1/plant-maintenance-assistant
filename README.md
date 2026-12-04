@@ -20,7 +20,7 @@ I built it to learn how to make LLM applications that are reliable enough for a 
 
 **Self-correcting search.** The first search found nothing useful, so the graph rewrote the query and searched again:
 
-![RAG trace](images/rag_trace.png)
+![RAG trace](images/rag_trace_v2.png)
 
 ---
 
