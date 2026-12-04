@@ -1,0 +1,13 @@
+#,question,retrieval_hit,answer_correct,cited_right_page,answer
+1,How often should the compressor oil filter be replaced?,True,True,True,"Based on the provided context, the compressor oil filter must be replaced every 500 hours of operation or six (6) months, whichever comes first [compr…"
+2,How often should the compressor oil be changed?,True,True,True,"The lubricating and cooling oil must be replaced every 500 hours of operation or six (6) months, whichever comes first [compressormanual.pdf p.53]."
+3,When should the oil separator element be replaced?,True,True,True,"Based on the provided manual, the oil separator element should be replaced:
+* Every twelve months or 1000 hours [compressormanual.pdf p.54].
+* Alterna…"
+4,What can cause excessive compressor oil temperature?,True,True,True,"Based on the provided context, excessive compressor oil temperatures or overheating can be caused by:
+
+* **Accumulation of foreign deposits (such as s…"
+5,What is the safety valve setting?,False,True,True,"Based on the provided manual, the safety valve setting is 150 psi (1034 kPa) [compressormanual.pdf p.35]."
+6,At what temperature does the high compressor temperature shutdown happen?,True,True,True,"Based on the provided manual, the high compressor temperature shutdown happens at 248°F (120°C) [compressormanual.pdf p.41]."
+7,Where should the compressor oil level be maintained?,False,False,False,"Based on the provided manual, the compressor oil level gauge should show no more than mid-scale when the unit is operated out-of-level [compressormanu…"
+8,What is the price of a Mahindra Thar?,,True,,Not found in the manuals.
